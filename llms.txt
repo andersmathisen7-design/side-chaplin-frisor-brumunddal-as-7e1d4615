@@ -1,0 +1,14 @@
+# Chaplin Frisør Brumunddal AS
+
+- Bransje: Frisering og barbering
+- Sted: Brumunddal
+- E-post: post@chaplin-frisor.no
+- Telefon: 62 34 31 44
+
+## Tjenester
+
+- Klipp og frisering: Vi klipper og friserer håret ditt, med utgangspunkt i det du ønsker deg.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).

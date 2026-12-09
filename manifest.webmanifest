@@ -1,0 +1,25 @@
+{
+  "name": "Chaplin Frisør Brumunddal AS",
+  "short_name": "Chaplin",
+  "description": "Chaplin Frisør Brumunddal AS er en frisørsalong i Brumunddal med klipp og frisering. Ring eller send en e-post for å avtale time.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#b8913d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
